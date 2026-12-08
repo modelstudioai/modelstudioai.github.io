@@ -169,6 +169,10 @@ section[id] { scroll-margin-top:96px; }
 .event-card p { font-size:13px; line-height:1.8; color:var(--body); margin-top:10px; }
 .event-bottom { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-top:16px; }
 .event-bottom small { font-size:11px; color:var(--body); }
+#feizhu-results-card { scroll-margin-top:90px; }
+.feizhu-results .event-track { color:var(--link-deep); }
+.feizhu-actions { justify-content:flex-start; flex-wrap:wrap; gap:8px 20px; }
+.feizhu-actions .btn { min-height:44px; padding:9px 18px; }
 .events-note { font-size:11px; line-height:1.8; color:var(--body); margin-top:25px; }
 .footer { padding:38px 24px max(38px,env(safe-area-inset-bottom,0px)); border-top:1px solid var(--line); background:var(--paper); }
 .footer-inner { max-width:1180px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
@@ -344,7 +348,12 @@ section[id] { scroll-margin-top:96px; }
     </article>
     <div class="events-grid">
       <article class="event-card"><p class="event-track">AI × 商业</p><h3>PAYATHON 2026 · AI付黑客松</h3><p>为 AI 产品接入支付，用真实付费验证商业价值。</p><div class="event-bottom"><small>报名及作品提交时间，以官网为准</small><a class="text-link" href="https://aipay.alipay.com/community/events/payathon-2026" target="_blank" rel="noopener noreferrer">赛事官网 <span aria-hidden="true">↗</span></a></div></article>
-      <article class="event-card"><p class="event-track">AI × 旅行</p><h3>飞猪 AI 旅行创新大赛</h3><p>开发 AI 旅行应用或智能体，可选自由或预设方向。</p><div class="event-bottom"><small>报名及作品提交时间，以官网为准</small><a class="text-link" href="https://opc.aliyun.com/feizhu" target="_blank" rel="noopener noreferrer">赛事官网 <span aria-hidden="true">↗</span></a></div></article>
+      <article class="event-card feizhu-results" id="feizhu-results-card" aria-labelledby="feizhu-event-title">
+        <p class="event-track">AI × 旅行 <span aria-hidden="true">·</span> <time datetime="2026-12-08">12 月 8 日</time></p>
+        <h3 id="feizhu-event-title">飞猪 AI 旅行创新大赛初评结果</h3>
+        <p>60 件参赛作品中，8 件晋级决赛，15 件获三等奖，30 件获入围奖。</p>
+        <div class="event-bottom feizhu-actions"><a class="btn btn-primary" href="/feizhu-2026/preliminary-results/">查看初评结果 <span aria-hidden="true">→</span></a><a class="text-link" href="https://opc.aliyun.com/feizhu" target="_blank" rel="noopener noreferrer">赛事官网 <span aria-hidden="true">↗</span></a></div>
+      </article>
     </div>
     <div class="creation-group" id="hackathon-creation" role="region" aria-labelledby="creation-heading">
       <article class="creation-package">
